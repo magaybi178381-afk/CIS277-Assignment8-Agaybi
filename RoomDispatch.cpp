@@ -1,4 +1,6 @@
 #include "RoomDispatch.h"
+#include <cstddef>
+#include <utility>
 
 // Add private comparison and iterative sift-down helpers here.
 // Choose by request count, then location, then room ID.
