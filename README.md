@@ -41,4 +41,4 @@ Open-request counts live in a max-heap stored in a `std::vector<RoomLoad>`. Whol
 
 ## AI Use
 - **Adapted code:** the sift-down idea comes from the course lesson "Heap Sort with Seven Numbers", rewritten iteratively. Starter files are unchanged.
-- **AI assistance:** Claude (Anthropic) drafted `RoomDispatch.cpp`, `tests/tie_test.cpp` and this README. I reviewed the code and ran all tests.
+- **AI assistance:** Claude drafted `RoomDispatch.cpp`, `tests/tie_test.cpp` and this README. I reviewed and edited the code and ran all tests.
