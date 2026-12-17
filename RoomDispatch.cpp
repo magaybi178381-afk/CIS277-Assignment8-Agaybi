@@ -31,7 +31,10 @@ void buildRoomHeap(std::vector<RoomLoad>& rooms) {
 }
 
 std::optional<RoomLoad> takeBusiest(std::vector<RoomLoad>& heap) {
-    // TODO: remove and return the root, then repair the remaining heap.
-    (void)heap;
-    return std::nullopt;
+    if (heap.empty()) return std::nullopt;
+    RoomLoad busiest = std::move(heap.front());
+    if (heap.size() > 1) heap.front() = std::move(heap.back());
+    heap.pop_back();
+    siftDown(heap, 0, heap.size());
+    return busiest;
 }
