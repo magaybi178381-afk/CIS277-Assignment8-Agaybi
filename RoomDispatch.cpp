@@ -6,8 +6,9 @@
 // Choose by request count, then location, then room ID.
 
 void buildRoomHeap(std::vector<RoomLoad>& rooms) {
-    // TODO: work from the last parent back to the root.
-    (void)rooms;
+    const std::size_t n = rooms.size();
+    for (std::size_t i = n / 2; i-- > 0;)
+        siftDown(rooms, i, n);
 }
 
 std::optional<RoomLoad> takeBusiest(std::vector<RoomLoad>& heap) {
